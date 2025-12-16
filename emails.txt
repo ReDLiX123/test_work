@@ -1,0 +1,5 @@
+test@gmail.com
+invalid-email-format
+nonexistentuser@thisdomaindoesnotexist12345.com
+admin@google.com
+user@example.com
