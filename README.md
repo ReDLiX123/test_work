@@ -16,23 +16,23 @@
 
 Установите необходимые библиотеки:
 
-POWERSHELL
+```POWERSHELL
 pip install dnspython requests python-dotenv
-
+```
 
 ### Задача 1: Проверка Email
 
 Запустите скрипт проверки:
 
-POWERSHELL
+```POWERSHELL
 python email_checker.py
-
+```
 
 Вы можете указать свой файл со списком адресов:
 
-POWERSHELL
+```POWERSHELL
 python email_checker.py my_list.txt
-
+```
 
 ### Задача 2: Отправка в Telegram
 
